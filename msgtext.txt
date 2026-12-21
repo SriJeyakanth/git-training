@@ -1,2 +1,3 @@
 Hello Git 
 Hello Nanba 
+Developer A has contributed 
