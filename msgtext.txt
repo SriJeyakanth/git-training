@@ -1,3 +1,4 @@
-Hello Git - Updated by Developer B
+
+Hello Git - Updated by Developer A and Developer B
 Hello Nanba 
 Developer A has contributed 
